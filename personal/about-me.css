@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+   padding-top: 0;
+}
+
+nav button img {
+    filter: brightness(1) invert(1);
+}
+
+.hero {
+    background-color: white;
+    color: black;
+    height: 840px;
+}
+
+nav a {
+    color: black;
+}
+
+.dropdown .content a {
+    color: white;
+}
+
+.search-input{
+    background-color: #000000;
+    border: 2px solid gold;
+}
+
+
+#sub {
+    border: 1px solid #0f0c0c;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+#signIn:hover::after{
+    width: 0;
+}
+
+.intro h1 {
+    font-size: 95px;
+    color: #635a5a;
+}
+
+.intro p {
+    margin-top: 40px;
+    margin-top: 40px;
+    font-family: cursive;
+    font-size: 20px;
+
+}
+
+.intro img {
+    top: 215px;
+}
+
+.signature {
+    position: absolute;
+    left: 800px;
+    top: 666px;
+}
+
+.skills {
+    min-height: 600px;
+    background-color: #232428;
+    
+}
+
+.skills h2 {
+    color: #F0CF3B;
+    text-align: center;
+    padding-top: 38px;
+    font-size: 35px;
+}
+
+.skills p {
+    color: white;
+    text-align: center;
+    font-size: 16px;
+    padding-top: 20px;
+    gap: 15px;
+}
+
+.row1, .row2, .row3, .row4 {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-top: 40px;
+}
+
+.row2 {
+    gap: 30px
+}
+
+.skill {
+    display: inline-flex;     /* not block / inline */
+    align-items: center;      /* vertical centering */
+    padding: 18px 30px;
+    background: #2a2b2e;
+    border-left: 3px solid #f5c518;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+
+

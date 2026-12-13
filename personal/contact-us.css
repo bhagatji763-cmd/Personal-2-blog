@@ -1,0 +1,81 @@
+.hero {
+    background-color: white;
+    color: black;
+    background-image: url("img/background_white_4k_3840x2160.jpg");
+    background-size: cover;
+    min-height: 840px;
+}
+
+nav a {
+    color: black;
+}
+
+nav button img {
+    filter: brightness(10) invert(1);
+}
+
+.dropdown .content a {
+    color: white;
+}
+
+.search-input{
+    background-color: #000000;
+    border: 2px solid gold;
+}
+
+#sub {
+    border: 1px solid #0f0c0c;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+#signIn:hover::after{
+    width: 0;
+}
+
+.intro h1 {
+    color: #635a5a;
+    font-size: 65px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.info {
+    display: flex;
+    margin-top: 160px;
+    margin-left: 285px;
+    gap: 290px;
+    font-family: math;
+    font-weight: bold;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+}
+
+.info-text {
+    display: flex;
+    margin-top: 20px;
+    margin-left: 284px;
+    gap: 165px;
+}
+
+.info-text p{
+   width: 221px;
+   margin-bottom: 20px;
+   color: rgb(0, 0, 0);
+}
+
+.info-text a {
+    color: rgb(0, 89, 244);
+    text-decoration: none;
+    font-family: cursive;
+}
+
+.social-2{
+    position: absolute;
+    top: 231px;
+    left: 950px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 20px;
+}
+

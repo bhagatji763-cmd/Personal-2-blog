@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.hero {
+    background-color: white;
+    color: black;
+    min-height: 1000px;
+}
+
+nav a {
+    color: black;
+}
+
+nav button img {
+    filter: brightness(10) invert(1);
+}
+
+.dropdown .content a {
+    color: white;
+}
+
+.search-input {
+    background-color: black;
+}
+
+
+#sub {
+    border: 1px solid #0f0c0c;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+#subs:hover::after{
+    width: 0;
+}
+
+
+.sign-in img {
+    height: 90px;
+    margin-left: 695px;
+    padding-top: 20px;
+}
+
+.sign-up{
+    height: 90px;
+    margin-left: 704px;
+    margin-top: 10px;
+    font-size: 19px;
+    font-family: cursive;
+}
+
+.box {
+    margin-left: 574px;
+}
+
+.box p {
+    font-size: 18px;
+    font-family: math;
+}
+
+input {
+    width: 335px;
+    padding: 13px;
+    margin-top: 8px;
+}
+
+.email {
+    padding-top: 15px;
+}
+
+.privacy {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    font-size: 15px;
+    margin-left: 600px;
+    font-family: math;
+}
+
+.privacy input {
+    width: 20px;
+    height: 20px;
+}
+
+.policy {
+    margin-top: 6px;
+}
+
+.plans {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+    margin-left: 250px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.plan-card {
+    border: 1px solid black;
+    border-radius: 9px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    width: 292px;
+}
+
+.plan-card h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.plan-card h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.description {
+   margin: 20px 0;
+   font-size: 18px;
+}
+
+.plan-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 55px;
+}
+
+button {
+    padding: 20px;
+    background-color: azure;
+    font-family: 'Bitcount Grid Double';
+}
